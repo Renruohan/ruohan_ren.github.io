@@ -32,7 +32,7 @@ Selected Publications
 
 \[4\] Erin Haus\*, Anthony Santella\*, Yichi Xu, Ruohan Ren, Dali Wang, Zhirong Bao. "[A Single-cell Spatiotemporal Manifold of Tissue Morphology and Dynamics.](https://www.cell.com/cell-reports-methods/fulltext/S2667-2375(26)00307-3)" _Cell Reports Methods_ (2026).
 
-\[5\] Zixuan Bian\*, Ruohan Ren\*, Yue Yang, Chris Callison-Burch. "[HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing.](https://arxiv.org/abs/2508.05899)" _ArXiv Preprint_ (2025).
+\[5\] Zixuan Bian\*, Ruohan Ren\*, Yue Yang, Chris Callison-Burch. "[HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing.](https://arxiv.org/abs/2508.05899)" _2027 International Conference on 3D Vision (3DV) (Accepted)_ (2027).
 
 
 \* Co-first authors
